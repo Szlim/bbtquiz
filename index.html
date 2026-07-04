@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What's Your Part-Time Job Bubble Tea? 🧋</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+
+  <!-- LANDING SCREEN -->
+  <section id="screen-landing" class="screen active">
+    <div class="card">
+      <div class="emoji-hero">🧋</div>
+      <h1>What's Your Part-Time Job Bubble Tea?</h1>
+      <p class="subtitle">Answer 8 fun questions (pulled from a pool of 20, so no two takes feel the same) and find out which of 12 real Singapore bubble tea drinks matches your work personality — plus the part-time gigs you'd actually vibe with.</p>
+      <button class="btn-primary" id="btn-start">Start the Quiz</button>
+      <p class="fine-print">Takes about 2 minutes. Just for fun — not a job application 😉</p>
+    </div>
+  </section>
+
+  <!-- QUIZ SCREEN -->
+  <section id="screen-quiz" class="screen">
+    <div class="progress-wrap">
+      <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+      <p class="progress-label" id="progress-label">Question 1 of 8</p>
+    </div>
+    <div class="card">
+      <h2 id="question-text">Question text</h2>
+      <div class="options" id="options-container"></div>
+    </div>
+    <div class="nav-row">
+      <button class="btn-secondary" id="btn-back">← Back</button>
+    </div>
+  </section>
+
+  <!-- MBTI SCREEN -->
+  <section id="screen-mbti" class="screen">
+    <div class="card">
+      <div class="emoji-hero">🔤</div>
+      <h2>One more thing (totally optional)</h2>
+      <p class="subtitle">Know your MBTI type? Add it in and we'll show it alongside your bubble tea result.</p>
+      <div class="mbti-grid" id="mbti-grid"></div>
+      <button class="btn-secondary btn-skip" id="btn-skip-mbti">Skip this step →</button>
+    </div>
+  </section>
+
+  <!-- RESULT SCREEN -->
+  <section id="screen-result" class="screen">
+    <div class="card result-card">
+      <p class="result-kicker">Your Part-Time Job Tea Is...</p>
+      <div class="emoji-hero" id="result-emoji">🧋</div>
+      <h1 id="result-name">Archetype Name</h1>
+      <p class="result-drink" id="result-drink">Based on: Drink Name</p>
+      <p class="result-mbti" id="result-mbti"></p>
+      <p class="result-summary" id="result-summary">Summary text</p>
+
+      <div class="result-section">
+        <h3>✨ Your Strengths</h3>
+        <ul id="result-strengths" class="pill-list"></ul>
+      </div>
+
+      <div class="result-section">
+        <h3>👀 Watch Out For</h3>
+        <p id="result-watchout"></p>
+      </div>
+
+      <div class="result-section">
+        <h3>💼 Jobs You'd Vibe With</h3>
+        <ul id="result-jobs" class="job-list"></ul>
+      </div>
+
+      <button class="btn-primary" id="btn-retake">Retake Quiz</button>
+    </div>
+  </section>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
